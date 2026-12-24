@@ -2,7 +2,7 @@
 
 > [!NOTE]
 > **📌 仓库状态** · 🟢 活跃(active) · `Markdown` · 生成 2026-12-14 · **工程线**
-> 🏠 [yimeng2026](https://github.com/yimeng2026) ｜ 🗂 [garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [garden-registry](https://github.com/yimeng2026/garden-registry)
+> 🏠 [YIMENGLAOSHI](https://github.com/YIMENGLAOSHI) ｜ 🗂 [garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 ## 一句话
 P 系（石油替代）可 fork 全套模板，garden 第 5 领域「能源与化工」。
@@ -20,7 +20,7 @@ cp -r templates/energy-chemicals <new-repo>/templates
 ```
 
 ## 关联
-母法：[garden-templates](https://github.com/yimeng2026/garden-templates) · 证据：[evidence-schema](https://github.com/yimeng2026/evidence-schema) · 登记：[petro-registry](https://github.com/yimeng2026/petro-registry)
+母法：[garden-templates](https://github.com/YIMENGLAOSHI/garden-templates) · 证据：[evidence-schema](https://github.com/YIMENGLAOSHI/evidence-schema) · 登记：[petro-registry](https://github.com/YIMENGLAOSHI/petro-registry)
 
 ## 红线
 未执行不得标 executed 及以上；建仓/合并/发布需逐字授权。
